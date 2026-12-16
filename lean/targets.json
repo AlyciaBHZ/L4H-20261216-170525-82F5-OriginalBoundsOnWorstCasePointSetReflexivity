@@ -9,5 +9,39 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-170525-82F5-OriginalBoundsOnWorstCasePointSetReflexivity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "2a15e3798f0768597772aa8a62b58cbbb17d451b2aa6aa0fee75d4e0fe634e3e",
+      "source": {
+        "revision": "18f6f0e5321df7df3df00db61963d33bcfb9e645",
+        "path": "README.md",
+        "sha256": "a87733cb0d92bd805c95a822b4041814a2ac4696ab52e29510e1265bc55bb2e8",
+        "authors": [
+          "Esther M. Arkin",
+          "Sándor P. Fekete",
+          "Ferran Hurtado",
+          "Joseph S. B. Mitchell",
+          "Marc Noy",
+          "Vera Sacristán",
+          "Saurabh Sethia"
+        ],
+        "locator": "Problem 66, Partial and Related Results, original bounds",
+        "prior_credit": "TOPP summarizes Corollary 3.3 of Arkin and coauthors. Their construction controls the number of interior points."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $n\\ge 3$, prove $\\lfloor n/4\\rfloor\\le\\rho(n)\\le\\lceil n/2\\rceil$.",
+          "title": "The original lower and upper bounds on point set reflexivity",
+          "value": "One construction forces many turns while a different construction works on arbitrary sets."
+        },
+        "zh": {
+          "statement": "证明对每个 $n\\ge 3$ 都有 $\\lfloor n/4\\rfloor\\le\\rho(n)\\le\\lceil n/2\\rceil$。",
+          "title": "点集最小反角数的原始上下界",
+          "value": "一种构造迫使反角大量出现，另一种构造适用于任意点集。"
+        }
+      }
+    }
+  }
 }
