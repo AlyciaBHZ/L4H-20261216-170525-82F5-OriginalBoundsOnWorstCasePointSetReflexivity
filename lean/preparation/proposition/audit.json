@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "三点取零，四点用三角形及其内部一点迫使至少一个。",
+      "clause": "lower",
+      "conclusion": "任何简单多边形的反角数不得低于点数除四的整数商。",
+      "definitions": "下界谓词包含一般位置、可行排列及全称计数三项。",
+      "dependencies": "原论文第六页引理给出大规模构造，表一覆盖小值。",
+      "hypotheses": "点集大小至少为三，反角按内角严格超过平角计算。",
+      "nonvacuity": "见证中的简单排列保证下界不会因无法成环而成立。",
+      "quantifiers": "每个规模都要存在一个难例，并核对其所有合法次序。",
+      "scope_and_credit": "与原推论下侧一致，没有提到按比例的渐近替代。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "五点得到三而六点也得到三，奇偶分支均吻合。",
+      "clause": "upper",
+      "conclusion": "点数先加一再整除二，正好实现上取整。",
+      "definitions": "上界通过排列产生的简单环上反角计数定义。",
+      "dependencies": "第三节定理给出内部点界，内部点数至多为总点数。",
+      "hypotheses": "点不能重复且任何三个标签构成非退化三角形。",
+      "nonvacuity": "凸多边形边界提供零反角的具体可行排列。",
+      "quantifiers": "对每一组给定坐标都必须找到至少一个合适排列。",
+      "scope_and_credit": "该项保留原始较宽上界，单独记录后来的改进。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "111489bfda4110d2fe9f5942ed9f559050491df5a0dd3d33dae051dfce930366",
+  "repository": "lean4human/L4H-20261216-170525-82F5-OriginalBoundsOnWorstCasePointSetReflexivity",
+  "reviewer_operation": "site-review-GFE3t907mBJgWHR8pWTRBAbmNYKurvFEi95vdDV-MXY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "原文将上下界并列，目标保留全部至少三个点的规模。下界由一个点集及其所有简单排列给出，上界需要覆盖每个点集。两者的整数除法分别实现下取整和上取整。",
+  "source_digest": "a87733cb0d92bd805c95a822b4041814a2ac4696ab52e29510e1265bc55bb2e8",
+  "target_id": "proposition"
+}
