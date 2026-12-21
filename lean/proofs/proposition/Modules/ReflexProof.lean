@@ -1864,7 +1864,4 @@ theorem lower (n : ℕ) (hn : 3 ≤ n) : lower66 n (n/4) := by
   · exact le_trans (by omega : n/4 ≤ (n+1)/4) (force g ht ht' π hπ (h π))
   omega
 
-theorem bounds : wishpool_target_prop :=
-  fun n hn => ⟨lower n hn, Peel.originalUpper n hn⟩
-
 end ReflexChain
